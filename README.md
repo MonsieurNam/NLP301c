@@ -1,1 +1,1 @@
-![Natural Language Processing](images/img.png)
+![Natural Language Processing](img.png)
