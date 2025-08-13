@@ -1,1 +1,1 @@
-![Natural Language Processing](docs/nlp_overview.png)
+![Natural Language Processing](images/img.png)
